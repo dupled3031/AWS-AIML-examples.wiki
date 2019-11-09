@@ -27,6 +27,10 @@ In the AWS console, navigate to Sagemaker. Then select, **Notebook** | **Noteboo
 Notebook instance name: aimlbootcamp
 Notebook instance type: any xlarge instance type
 
+Select the creation of a new IAM role. Give it access to all S3 buckets.
+
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-new-iam-role-when-creating-nb-instance.png]]
+
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-instance-2.png]]
 
 Git repositories:
@@ -68,5 +72,17 @@ Then paste in the following JSON in the window.
 [iam-policy.json](https://github.com/dupled3031/AWS-AIML-examples/blob/master/setup/iam-policy.json)
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/json-edit.png]]
+
+After pasting.
+
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/policy%20after%20copy-paste.png]]
+
+Click continue/review policy.
+
+Give it a name like aimlbootcamppolicyforsagemaker
+
+Step through all the steps. You should have something that looks like this.
+
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/iam-policy-done.png]]
 
 
