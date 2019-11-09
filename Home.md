@@ -65,6 +65,8 @@ Where it shows the tabs "Visual Editor" and "JSON", click on **"JSON"**.
 
 Then paste in the following JSON in the window.  
 
+[iam-policy.json](https://github.com/dupled3031/AWS-AIML-examples/blob/master/setup/iam-policy.json)
+
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/json-edit.png]]
 
 
