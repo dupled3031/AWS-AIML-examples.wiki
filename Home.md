@@ -45,16 +45,26 @@ The instance will take about five minutes to start up. In the mean time, proceed
 
 For the notebook instance you just created in the previous step, click on the hyperlink with the name of the instance to open up the instance detail panel.
 
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/navigate-created-notebook-instance.png]]
+
 Now scroll down until you see the section **"Permissions and encryption"**. 
+
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/click-sagemaker-role.png]]
 
 Where you see "IAM role ARN", click on the hyperlink, which will open up IAM.  
 
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/iam-viewing-sagemaker-role.png]]
+
 Select the option to **"Add inline policy"**.
+
+
 
 Where it shows the tabs "Visual Editor" and "JSON", click on **"JSON"**. 
 
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/iam-create-policy.png]]
+
 Then paste in the following JSON in the window.  
 
-
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/json-edit.png]]
 
 
