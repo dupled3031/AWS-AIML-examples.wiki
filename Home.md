@@ -20,18 +20,24 @@ Then navigate down to **Credits** and enter in the coupon.
 
 In the AWS console, navigate to Sagemaker. Then select, **Notebook** | **Notebook Instances**. Click the **Create Notebook instance** button.
 
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/notebook-instances-select.png]]
+
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-istance1.png]]
 
 Notebook instance name: aimlbootcamp
 Notebook instance type: any xlarge instance type
+
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-instance-2.png]]
+
 Git repositories:
 > Choose "Clone a public Git repository to this notebook only"
 
 > Git repository URL: https://github.com/dupled3031/AWS-AIML-examples.git
 
-Click **Create Notebook Instance**
-Choose a name for the notebook, for example "aimlbootcamp" as the instance name. 
-You can bump the instance size up to extra large.  
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-instance-git-repo-config.png]]
 
+Click **Create Notebook Instance**
+  
 The instance will take about five minutes to start up. In the mean time, proceed to the next step.
 
 
