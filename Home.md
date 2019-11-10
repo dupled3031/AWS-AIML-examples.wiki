@@ -14,11 +14,19 @@ You need an AWS account for these labs, and depending on the lab you also need a
 
 ## Step 1 - apply lab credits if you have any
 
+
+***
+
+
 1.1. Navigate to the account link at the top right of your window.
 
 Select **Account**. 
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/navigate-account.png]]
+
+
+***
+
 
 1.2. Then navigate down to **Credits** and enter in the coupon.
 
@@ -28,10 +36,21 @@ Select **Account**.
 
 ## Step 2 - Set up your Sagemaker Jupyter Notebook instance
 
+
+***
+
+
 2.1. In the AWS console, navigate to Sagemaker. 
+
+
+***
+
+
 2.2. Then select, **Notebook** | **Notebook Instances**. 
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/notebook-instances-select.png]]
+
+***
 
 2.3. Click the **Create Notebook instance** button.
 
@@ -46,6 +65,8 @@ Select **Account**.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-instance-2.png]]
 
+***
+
 2.4. When you get to the Git section, choose the following.
 
 Git repositories:
@@ -53,6 +74,8 @@ Git repositories:
 * Git repository URL: https://github.com/dupled3031/AWS-AIML-examples.git
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-instance-git-repo-config.png]]
+
+***
 
 2.5. Click **Create Notebook Instance**
   
@@ -62,29 +85,41 @@ The instance will take about five minutes to start up. In the mean time, proceed
 
 ## Step 3 - Give the Sagemaker instance IAM permissions to invoke with other AWS services
 
+***
+
 3.1. For the notebook instance you just created in the previous step, click on the hyperlink with the name of the instance to open up the instance detail panel.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/navigate-created-notebook-instance.png]]
+
+***
 
 3.2. Now scroll down until you see the section **"Permissions and encryption"**. 
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/click-sagemaker-role.png]]
 
+***
+
 3.3. Where you see "IAM role ARN", click on the hyperlink, which will open up IAM.  
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/iam-viewing-sagemaker-role.png]]
 
+***
+
 3.4. Select the option to **"Add inline policy"**.
 
-
+***
 
 3.5. Where it shows the tabs "Visual Editor" and "JSON", click on **"JSON"**. 
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/iam-create-policy.png]]
 
+***
+
 3.6. Then copy the Json that is in the location (it is easier to open in a separate window).
 
 [iam-policy.json](https://github.com/dupled3031/AWS-AIML-examples/blob/master/setup/iam-policy.json)
+
+***
 
 3.7. No copy the copied json in the IAM policy section.
 
@@ -95,9 +130,15 @@ This is what it looks like after pasting.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/policy%20after%20copy-paste.png]]
 
+***
+
 3.8. Click continue/review policy.
 
+***
+
 3.9. Give it a name like aimlbootcamppolicyforsagemaker
+
+***
 
 3.10. Step through all the steps. You should have something that looks like this.
 
@@ -105,4 +146,4 @@ This is what it looks like after pasting.
 
 Your setup is now done.  You can now access the Jupyter (if your in stance is up and running).
 
-
+***
