@@ -56,12 +56,13 @@ Select **Account**.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-istance1.png]]
 
-* **Notebook instance name:** aimlbootcamp
-* **Notebook instance type:** any xlarge instance type
 
 ***
 
 2.4. Fill in details around the notebook instance. Use defaults unless stated otherwise.
+
+* **Notebook instance name:** aimlbootcamp
+* **Notebook instance type:** any xlarge instance type
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-instance-2.png]]
 
