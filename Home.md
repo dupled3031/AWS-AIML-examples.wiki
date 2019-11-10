@@ -12,7 +12,7 @@ You need an AWS account for these labs, and depending on the lab you also need a
 ***
 
 
-## Step 1 - apply lab credits if you have any
+## Step 1 - apply lab credits if you have any (otherwise go to step 2)
 
 
 ***
