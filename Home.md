@@ -37,7 +37,7 @@ In the AWS console, navigate to Sagemaker. Then select, **Notebook** | **Noteboo
 Notebook instance name: aimlbootcamp
 Notebook instance type: any xlarge instance type
 
-Select the creation of a new IAM role. Give it access to all S3 buckets.
+**Select the creation of a new IAM role**. Give it access to all S3 buckets.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-new-iam-role-when-creating-nb-instance.png]]
 
