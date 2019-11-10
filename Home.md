@@ -162,3 +162,16 @@ Your setup is now done.  You can now access the Jupyter (if your in stance is up
 
 ## Step 4 - Access your Jupyter environment.
 
+4.1. Log into Jupyter.
+
+Locate your notebook instance. Wait until it is in service. Once it is in service, click the link "**Open Jupyter**".
+
+![Locate your Notebook instance](https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/locate-created-nb-instance-open-jupyter.png)
+
+***
+
+4.2. You will now see a folder structure that align with the Github sample structure. In here you will have Jupyter notebooks that you can use for labs and sample code.
+
+![Jupyter environment](https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/accessing-jupyter-notebook.png)
+
+***
