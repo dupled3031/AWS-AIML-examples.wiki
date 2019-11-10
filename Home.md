@@ -94,7 +94,7 @@ The instance will take about five minutes to start up. In the mean time, proceed
 
 ***
 
-3.1. For the notebook instance you just created in the previous step, click on the hyperlink with the name of the instance to open up the instance detail panel.
+3.1. For the notebook instance you just created in the previous step, click on the hyperlink with the name of the instance to open up the instance detail panel. Even if the notebook instance is still launching, you can continue with this section as it involves setting IAM roles for upcoming labs.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/navigate-created-notebook-instance.png]]
 
