@@ -59,15 +59,21 @@ Select **Account**.
 * **Notebook instance name:** aimlbootcamp
 * **Notebook instance type:** any xlarge instance type
 
-**Select the creation of a new IAM role**. Give it access to all S3 buckets.
+***
 
-[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-new-iam-role-when-creating-nb-instance.png]]
+2.4. Fill in details around the notebook instance. Use defaults unless stated otherwise.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-instance-2.png]]
 
 ***
 
-2.4. When you get to the Git section, choose the following.
+2.5. **Select the creation of a new IAM role**. Give it access to all S3 buckets.
+
+[[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-new-iam-role-when-creating-nb-instance.png]]
+
+***
+
+2.6. When you get to the Git section, choose the following.
 
 Git repositories:
 * Choose "Clone a public Git repository to this notebook only"
@@ -77,7 +83,7 @@ Git repositories:
 
 ***
 
-2.5. Click **Create Notebook Instance**
+2.7. Click **Create Notebook Instance**
   
 The instance will take about five minutes to start up. In the mean time, proceed to the next step.
 
