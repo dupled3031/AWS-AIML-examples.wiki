@@ -159,3 +159,6 @@ This is what it looks like after pasting.
 Your setup is now done.  You can now access the Jupyter (if your in stance is up and running).
 
 ***
+
+## Step 4 - Access your Jupyter environment.
+
