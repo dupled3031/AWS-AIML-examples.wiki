@@ -1,8 +1,16 @@
 # AWS-AIML-examples
 
+
+***
+
+
 ## Prerequisites
 
 You need an AWS account for these labs, and depending on the lab you also need a role with administrator access on the account to configure the neccessary IAM roles.
+
+
+***
+
 
 ## Step 1 - apply lab credits if you have any
 
@@ -15,6 +23,8 @@ Select **Account**.
 Then navigate down to **Credits** and enter in the coupon.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/apply-credits.png]]
+
+***
 
 ## Step 2 - Set up your Sagemaker Jupyter Notebook instance
 
@@ -44,6 +54,7 @@ Click **Create Notebook Instance**
   
 The instance will take about five minutes to start up. In the mean time, proceed to the next step.
 
+***
 
 ## Step 3 - Give the Sagemaker instance IAM permissions to invoke with other AWS services
 
