@@ -175,3 +175,13 @@ Locate your notebook instance. Wait until it is in service. Once it is in servic
 ![Jupyter environment](https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/accessing-jupyter-notebook.png)
 
 ***
+
+4.3 (Optional): Navigate to a sample notebook. 
+
+You can use this one as a sample: AWS-AIML-examples/aiservices/rekognition/amazon-rekognition-labels-faces-text-detection.ipynb
+
+Choose "Cell", "Run All" from the menu and validate that it runs.
+
+Make sure that all the steps run without error.
+
+
