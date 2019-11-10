@@ -6,7 +6,7 @@
 
 ## Prerequisites
 
-You need an AWS account for these labs, and depending on the lab you also need a role with administrator access on the account to configure the neccessary IAM roles.
+You need an AWS account for these labs, and depending on the lab you also need a role with administrator access on the account to configure the necessary IAM roles. These labs should performed in non-Production accounts, ideally in sandbox environments.
 
 
 ***
@@ -45,21 +45,26 @@ Select **Account**.
 
 ***
 
+2.2. Make sure that your region in the top-right corner is "US East (N. Virginia)"
 
-2.2. Then select, **Notebook** | **Notebook Instances**. 
+
+***
+
+
+2.3. Then select, **Notebook** | **Notebook Instances**. 
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/notebook-instances-select.png]]
 
 ***
 
-2.3. Click the **Create Notebook instance** button.
+2.4. Click the **Create Notebook instance** button.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-notebook-istance1.png]]
 
 
 ***
 
-2.4. Fill in details around the notebook instance. Use defaults unless stated otherwise.
+2.5. Fill in details around the notebook instance. Use defaults unless stated otherwise.
 
 * **Notebook instance name:** aimlbootcamp
 * **Notebook instance type:** any xlarge instance type
@@ -68,13 +73,13 @@ Select **Account**.
 
 ***
 
-2.5. **Select the creation of a new IAM role**. Give it access to all S3 buckets.
+2.6. **Select the creation of a new IAM role**. Give it access to all S3 buckets.
 
 [[https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/create-new-iam-role-when-creating-nb-instance.png]]
 
 ***
 
-2.6. When you get to the Git section, choose the following.
+2.7. When you get to the Git section, choose the following.
 
 Git repositories:
 * Choose "Clone a public Git repository to this notebook only"
@@ -84,7 +89,7 @@ Git repositories:
 
 ***
 
-2.7. Click **Create Notebook Instance**
+2.8. Click **Create Notebook Instance**
   
 The instance will take about five minutes to start up. In the mean time, proceed to the next step.
 
