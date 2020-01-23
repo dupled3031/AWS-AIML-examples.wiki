@@ -176,11 +176,16 @@ Locate your notebook instance. Wait until it is in service. Once it is in servic
 
 ![Jupyter environment](https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/Jupyterlab.png)
 
+For our labs we will be running Python 3. If prompted, you can select any of the conda_*_36 kernels unless stated otherwise.
+
 ***
 
 4.3 (Optional): Navigate to a sample notebook. 
 
+
 You can use this one as a sample: AWS-AIML-examples/deep-neuralnet-introduction/basic-deep-neural-net-pima-diabetes-prediction.ipynb
+
+If prompted choose the following kernel: conda_tensorflow_36
 
 Choose "Cell", "Run All" from the menu and validate that it runs.
 
