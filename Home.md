@@ -164,7 +164,7 @@ Your setup is now done.  You can now access the Jupyter (if your in stance is up
 
 4.1. Log into Jupyter.
 
-Locate your notebook instance. Wait until it is in service. Once it is in service, click the link "**Open Jupyter**".
+Locate your notebook instance. Wait until it is in service. Once it is in service, click the link "**Open JupyterLab**".
 
 ![Locate your Notebook instance](https://github.com/dupled3031/AWS-AIML-examples/blob/master/images/locate-created-nb-instance-open-jupyter.png)
 
